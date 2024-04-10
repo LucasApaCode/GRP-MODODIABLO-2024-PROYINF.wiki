@@ -1,1 +1,3 @@
-Welcome to the GRP-MODODIABLO-2024-PROYINF wiki!
+# Wiki Modo Diablo
+
+Los elementos trabajados son los siguientes:
