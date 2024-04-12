@@ -1,1 +1,1 @@
-Los criterios de éxito que consideraremos son:
+Los criterios de éxito del proyecto son:
