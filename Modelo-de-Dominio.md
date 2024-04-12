@@ -1,1 +1,1 @@
-![Modelo de Dominio](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/MD.png?raw=true)
+![Modelo de Dominio](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/md.drawio.png?raw=true)
