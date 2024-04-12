@@ -1,1 +1,1 @@
-Nuestros criterios son:
+Los criterios de éxito que consideraremos son:
