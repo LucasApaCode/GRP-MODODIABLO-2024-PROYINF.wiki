@@ -1,4 +1,4 @@
-![Diagrama de Contexto](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/dc.png?raw=true)
+![Diagrama de Contexto](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/dc.jpg?raw=true)
 
 Este diagrama de contexto considera a únicamente a aquellos actores que interactúan directamente con el software según la explicación dada en la sección de [Actores Relevantes](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/wiki/Actores-Relevantes).
 
