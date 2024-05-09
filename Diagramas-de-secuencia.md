@@ -10,7 +10,7 @@ cardiacas para evaluar la función cardiaca de manera mas precisa.
 
 3. HU: Como cardiólogo, quiero una aplicación que me permita introducir imágenes en
 diversos formatos para poder aplicar diversos tipos de filtros. 
-![HU3b](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/assets/117328913/9e59e5e1-4ae9-4df2-8a34-21f8097b0c55)
+![HU3c](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/assets/117328913/ecdb3d71-6480-43eb-9c65-39d9f3cfefb9)
 
 4. HU: Como tecnólogo médico, quiero aplicar el filtro de contraste a una imagen cardiaca
 para mejorar la visualización de tejidos y estructuras específicas.
