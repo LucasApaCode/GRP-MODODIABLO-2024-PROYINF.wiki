@@ -9,8 +9,7 @@ Respecto de las historias de usuario de la entrega 2, se generan los siguientes 
 * HU-03: "Filtro de Contraste"
 ![HU4](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/assets/117328913/c3ca5810-e86d-47ed-886b-752692395c98)
 
-* HU-04: Como cardiólogo, quiero una aplicación que me permita introducir imágenes en
-diversos formatos para poder aplicar diversos tipos de filtros. 
+* ![HU-04: "Diferentes Formatos"](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/4)
 ![HU3c](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/assets/117328913/ecdb3d71-6480-43eb-9c65-39d9f3cfefb9)
 
 Explicación:
