@@ -1,4 +1,4 @@
 ![MVC](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/assets/117328913/3dd6168d-bfc0-4dcc-9257-7731bab870a5)
 
-Este MVC se crea a partir de considerar como uno de los actores relevantes a los especialistas médicos o clínicos, es decir, los tecnólogos médicos, médicos especialistas, radiólogos, etc. Y uno de los posibles escenarios relevantes que vendría siendo cuando estos actores deseen utilizar el programa para visualizar o modificar visualmente las imágenes o archivos a ingresados. 
+Este MVC se crea a partir de considerar como uno de los actores relevantes a los especialistas médicos o clínicos, es decir, los tecnólogos médicos, médicos especialistas, radiólogos, etc. Y uno de los posibles escenarios relevantes que vendría siendo cuando estos actores deseen utilizar el programa para visualizar o modificar visualmente las imágenes o archivos ingresados. 
 Este MVC es implementado posteriormente a través de crear el código para el programa que cuente con la interfaz para recibir y modificar visualmente imágenes o archivos (vista), con las órdenes recibidas del usuario (interacción controlador-modelo).
