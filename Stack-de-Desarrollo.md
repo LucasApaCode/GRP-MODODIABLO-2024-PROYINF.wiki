@@ -1,4 +1,5 @@
 **Stack**
+
 *Para el funcionamiento de la aplicación es necesario utilizar Python, más los módulos: Pillow, Pydicom, Tkinter, TtkThemes y Numpy.
 
 **Instrucciones**
