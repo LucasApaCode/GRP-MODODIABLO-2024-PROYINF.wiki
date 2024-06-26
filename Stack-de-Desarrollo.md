@@ -5,7 +5,10 @@ Para el funcionamiento de la aplicación es necesario utilizar Python, más los 
 **Instrucciones**
 1. Instalar Python
 2. Instalar los módulos mencionados anteriormente utilizando el comando "pip install" en la terminal
-3. Descargar el [archivo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/Procesador_Imagenes_filtro_negativo.py) adjunto en este repositorio
+3. Descargar el [archivo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/prototipo_v2.py) adjunto en este repositorio
 4. Ejecutar el archivo.
 
-Característica implementada: [Filtro Negativo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/1)
+Características implementada: 
+ - [Filtro Negativo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/1)
+ - [Filtro de Contraste](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/3)
+ - [Mapas de Color](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/2)
