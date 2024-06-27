@@ -12,3 +12,4 @@ Características implementada:
  - [Filtro Negativo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/1)
  - [Filtro de Contraste](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/3)
  - [Mapas de Color](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/2)
+ - [Formato DICOM](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/issues/4)
