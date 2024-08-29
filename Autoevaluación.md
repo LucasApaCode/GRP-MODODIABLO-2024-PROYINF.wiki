@@ -9,6 +9,7 @@ En la siguiente sección se presentarán para cada Alpha un estado que evaluamos
 ## Esfuerzo
    ### Trabajo: Started
    ![Trabajo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/Work_status.jpeg?raw=true)
+   * Para este Alpha, evaluamos hasta el estado "Iniciado" como completo, ya que hemos definido objetivos, metas y alcance de forma clara. Además, hemos conformado el equipo con sus respectivas responsabilidades y nos aseguramos con los recursos y herramientas para el desarrollo del proyecto. Finalmente, hemos empezado con las actividades para el desarrollo de la primera versión del software. 
    ### Forma de Trabajo: In place
    ![Forma de Trabajo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/Way_of_working_status.jpeg?raw=true) 
    ### Equipo: Collaborating
