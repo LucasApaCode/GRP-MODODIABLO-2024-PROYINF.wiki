@@ -20,3 +20,5 @@ En la siguiente sección se presentarán para cada Alpha un estado que evaluamos
    * Hemos evaluado que para este alpha el estado en el que se encuentra es "In place", ya que hemos definido las maneras y herramientas de trabajo para el equipo, en donde todos tenemos acceso y usos de estas, aunque aun no las consideramos del todo naturalizadas por lo que no hemos evaluado el siguiente estado.
    ### Equipo: Collaborating
    ![Equipo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/Team_status.jpeg?raw=true)
+   * Hemos evaluado que para este alpha el estado en el que se encuentra es "Collaborating", ya que las personas que conforman el equipo tienen definidas sus responsabilidades, además se han establecido formas de comunicación para la reuniones y el avance del proyecto. Los miembros del equipo se conocen por lo que existe la confianza para transmitir ideas y hablar honestamente, lo que conlleva a que trabajemos como una unidad y nos centremos en los objetivos y metas.
+
