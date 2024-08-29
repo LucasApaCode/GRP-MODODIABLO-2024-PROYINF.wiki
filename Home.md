@@ -1,6 +1,6 @@
 # Wiki Modo Diablo
 
-## Primera Semestre
+## Primer Semestre
 Los elementos trabajados son los siguientes: 
 
 * [Objetivos](Objetivos)
