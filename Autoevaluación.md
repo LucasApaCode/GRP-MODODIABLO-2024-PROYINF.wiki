@@ -2,6 +2,8 @@ En la siguiente sección se presentaran para cada Alpha un estado que evaluamos 
 ## Cliente
 ## Solución
    ### Requisitos: El estado en el que se encuentra este alpha corresponde al "aceptable". El proyecto realizado, el cual consistía en construir un software que permitiera alterar una imagen aplicando contraste, mapas de colores o un filtro negativo, cumple de buena forma los puntos requeridos para alcanzar el estado anteriormente mencionado. Una de las razones, es que inicialmente los requisitos describían una solución aceptable para el mismo cliente, dejando estipulado de forma clara lo que requería realmente a nivel de procesamiento de imágenes. También, lo anterior dio a notar que los mismos requisitos eran relativamente estables, lo cual también se notó ya que nunca cambiaron durante el transcurso del pasado semestre. Por otra parte, este alpha no alcanzó los estados siguientes ("Tratado" y "Cumplido"), ya que uno de los interesados no quedó muy conforme con el software desarrollado, debido a que esperaba más una página web que una aplicación de escritorio. Lo anterior da a notar que no habían los suficientes requisitos para que el nuevo sistema hubiera sido aceptable, lo cual también destaca que hay requisitos excepcionales que impiden que el sistema se considere completo.
+   ![Requerimiento_aceptable](https://github.com/user-attachments/assets/c38d51cb-8d87-4cb6-b147-2034a49b510f)
+
 ## Esfuerzo
    ### Trabajo: Started
    ![Trabajo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/Work_status.jpeg?raw=true)
