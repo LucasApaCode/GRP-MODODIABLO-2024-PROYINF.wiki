@@ -16,3 +16,5 @@ Los elementos trabajados son los siguientes:
 * [Resultados Finales](Resultados-Finales)
 
 ## Segundo Semestre
+
+* [Autoevaluación de estados](Autoevaluación)
