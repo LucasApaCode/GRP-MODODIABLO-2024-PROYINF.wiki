@@ -1,5 +1,16 @@
-En la siguiente sección se presentarán para cada Alpha un estado que evaluamos para nuestro proyecto inicial.
+En la siguiente sección se presentarán para cada Alpha un estado que evaluamos para nuestro proyecto inicial.33
 ## Cliente
+### Stakeholders: Recognized
+![image](https://github.com/user-attachments/assets/b00fec86-5ec7-4de3-8f6c-265ca75a3cb8)
+
+* Se determinó que, a pesar de haber identificado a todos los involucrados en el desarrollo y uso del software, falta representarlos adecuadamente dentro del mismo, pues actualmente el software es de tipo aplicativo de escritorio solo enfocado en un grupo de stakeholders: los que editarán la imagen (doctores, tecnólogos, radiólogos). 
+
+### Opportunity: Value Established
+
+![image](https://github.com/user-attachments/assets/97e1ac4b-d0d3-4694-8fa4-2f1eb982ca3f)
+
+* Los criterios de éxito del software ya fueron determinado, mas no han sido considerados dentro del software en su totalidad. Es decir, no hay forma de medirlos más allá de la teoría y se considerará como "Viable" cuando así sea.
+
 ## Solución
    ### Requisitos: Acceptable 
    ![image](https://github.com/user-attachments/assets/9e300a2d-d805-450e-973f-09451ecd77e4)
