@@ -1,4 +1,4 @@
-En la siguiente sección se presentarán para cada Alpha un estado que evaluamos para nuestro proyecto inicial.33
+En la siguiente sección se presentarán para cada Alpha un estado que evaluamos para nuestro proyecto inicial.
 ## Cliente
 ### Stakeholders: Recognized
 ![image](https://github.com/user-attachments/assets/b00fec86-5ec7-4de3-8f6c-265ca75a3cb8)
