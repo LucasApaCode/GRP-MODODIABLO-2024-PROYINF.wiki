@@ -9,7 +9,7 @@ En la siguiente sección se presentarán para cada Alpha un estado que evaluamos
 
 ![image](https://github.com/user-attachments/assets/97e1ac4b-d0d3-4694-8fa4-2f1eb982ca3f)
 
-* Los criterios de éxito del software ya fueron determinado, mas no han sido considerados dentro del software en su totalidad. Es decir, no hay forma de medirlos más allá de la teoría y se considerará como "Viable" cuando así sea.
+* Los criterios de éxito del software ya fueron determinados, mas no han sido considerados dentro del software en su totalidad. Es decir, no hay forma de medirlos más allá de la teoría y se considerará como "Viable" cuando así sea.
 
 ## Solución
    ### Requisitos: Acceptable 
