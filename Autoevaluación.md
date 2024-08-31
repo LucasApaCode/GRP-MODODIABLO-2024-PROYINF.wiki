@@ -33,3 +33,10 @@ En la siguiente sección se presentarán para cada Alpha un estado que evaluamos
    ![Equipo](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/blob/main/images/Team_status.jpeg?raw=true)
    * Hemos evaluado que para este alpha el estado en el que se encuentra es "Collaborating", ya que las personas que conforman el equipo tienen definidas sus responsabilidades, además se han establecido formas de comunicación para la reuniones y el avance del proyecto. Los miembros del equipo se conocen por lo que existe la confianza para transmitir ideas y hablar honestamente, lo que conlleva a que trabajemos como una unidad y nos centremos en los objetivos y metas.
 
+# Prioridades
+## Stakeholders
+* Consideramos prioritario pasar al siguiente estado de los _stakeholders _porque, además de ser uno de los estados que más 'atrasado' se encuentra en comparación al resto, el poder incluir a todos los actores relevantes nos permite tener el feedback de todas las partes, que es 100% necesario para saber si dar o no el siguiente paso en el desarrollo del software.
+* Como medida para avanzar de estado, consideramos el uso de un login que entregue distintos tipos de sesiones según el tipo de usuario ingresado. El paciente deberá, por ejemplo, solo poder ver su imagen y no tener disponible la edición de la misma.
+
+## Opportunity
+* Tenemos en cuenta que el éxito del software debe ser comprobable, por lo que no solo la opinión de los stakeholders es prioritaria, si no también resultados 'tangibles' para un análisis apropiado del rendimiento y que tan bien está solucionando el software los problemas. Es por esto, que podemos agregar a nuestro software un temporizador de sesión, para saber cuanto tarda, por ejemplo, un médico en editar una imagen, o un paciente en revisar su examen. 
