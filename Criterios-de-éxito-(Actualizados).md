@@ -1,5 +1,6 @@
 Los criterios de éxitos para este segundo semestre son: 
-* La página web es compatible con al menos 2 navegadores diferentes (FOSS browsers) sin pérdida de funcionalidad.
-* Las herramientas de visualización, medición y ajuste de imagen se encuentran visibles y son de acceso rápido para los agentes correspondientes (servicio médico).
-* Al subir una imagen DICOM esta puede ser visualizada a una definición estable.
-
+* El sistema debe ser compatible con al menos dos navegadores de software libre (FOSS) sin pérdida de funcionalidad, lo cual se puede evaluar mediante pruebas de compatibilidad y recibiendo feedback de la experiencia de usuario en ambos navegadores.
+* Las herramientas de visualización, medición y ajuste de imagen deben ser fácilmente accesibles para el personal médico, lo que se puede medir evaluando la rapidez con la que los usuarios pueden acceder y utilizar estas funciones.
+* Al subir imágenes DICOM, estas deben visualizarse con una definición estable, lo que se puede comprobar con comparaciones con estándares de visualización médica.
+* El sistema debe garantizar el anonimato de los usuarios mediante la encriptación de datos y la asociación de un identificador único (ID), lo que se puede evaluar revisando los protocolos de seguridad y el acceso restringido a la información médica sin capacidad de modificación.
+* Cuando el usuario "paciente" accede con su ID al sistema, debe poder visualizar únicamente sus imágenes médicas y los datos de cabecera, sin capacidad de modificarlos, lo cual se puede evaluar pruebas de penetración y control de acceso.
