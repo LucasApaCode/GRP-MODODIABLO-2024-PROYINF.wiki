@@ -1,3 +1,7 @@
 ![DiagramaContexto (2)](https://github.com/user-attachments/assets/0308d79e-f694-4619-abcf-b746955a4f76)
 
 Al igual que en el proyecto pasado, este diagrama de contexto considera a únicamente a aquellos actores que interactúan directamente con el software según la explicación dada en la sección de [Actores Relevantes](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/wiki/Actores-Relevantes-(Actualizados)).
+
+Acá se puede ver como el Tecnólogo Médico es el encargado de entregar a la página web (input) la imagen capturada por medio de una Resonancia Magnética o Escáner. Por otra parte, la página web le brinda al Tecnólogo ciertas herramientas de medición, las cuales le permiten efectuar mediciones y realizar las configuraciones deseadas en la misma imagen. Lo anterior también le permite recibir (output) una imagen en visualización 3D y con ediciones de color según lo necesitado. Lo anterior ocurre de manera similar con el Cardiólogo y/o Radiólogo para poder obtener la imagen editada. 
+
+Por otro lado, también se encuentra el Administrador de Base de Datos quien por parte de la Página Web recibe las credenciales de los usuarios que utilizan el mismo sitio web. Por otra parte, el Administrador delimita y entrega los permisos en la página web a los usuarios correspondientes (ya sean pacientes, cardiólogos, radiólogos y tecnólogos) para poder visualizar solo las imágenes que les conciernen. 
