@@ -22,3 +22,4 @@ Los elementos trabajados son los siguientes:
 * [Objetivos](Objetivos-(Actualizados))
 * [Criterios de éxito](Criterios-de-éxito-(Actualizados))
 * [Actores Relevantes](Actores-Relevantes-(Actualizados))
+* [Diagrama de Contexto](Diagrama-de-Contexto-(Actualizado))
