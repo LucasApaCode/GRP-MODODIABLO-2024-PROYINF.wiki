@@ -1,1 +1,5 @@
 ![Mod_dom (1)](https://github.com/user-attachments/assets/3472c31c-8a4c-4f9f-8a5d-aa55964f46bd)
+
+Este modelo de dominio representa el contexto actual sobre el que tratará el desarrollo de la página web. Se puede apreciar el cómo un paciente interactúa con una máquina de Resonancia o Escáner, la cual es controlada por un Tecnólogo Médico. Esta generará en una imagen que cumple con un formato establecido por DICOM, para después ser analizada por un Cardiólogo, Radiólogo o el mismo Tecnólogo mencionado anteriormente. La imagen también contará con ciertos permisos de visualización, los cuales son gestionados por el Administrador de Base de Datos. Esto se realiza para que no cualquier usuario (ya sea paciente o médico) pueda acceder a dicha información privada. Una vez realizado el análisis y que se hayan delegado los permisos correspondientes, el paciente normalmente espera un diagnóstico, el cual es generado por alguno de los doctores indicados anteriormente.
+
+**Con analizar nos referimos a que la imagen entrega el conocimiento e información, la cual puede ser utilizada por los profesionales mencionados.
