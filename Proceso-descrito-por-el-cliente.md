@@ -6,4 +6,4 @@ Para este semestre, el cliente solicita un Software para la visualización y pro
 - Generar MIP (Maximum Intensity Projection) y rotación 3D
 - Generar MPR - con cambios de orientación (Multiplanar reformatting) 
 
-Como actualización con respecto al semestre anterior, es que ahora todas las características nombradas anteriormente deben ir implementándose de forma constante durante el desarrollo del semestre. También, uno de los cambios que hay que considerar, es que ahora lo anterior se debe desarrollar en una aplicación web, ya que hay tener en cuenta varios factores de seguridad de los doctores y del paciente. 
+Como actualización con respecto al semestre anterior, ahora todas las características nombradas anteriormente deben ir implementándose de forma constante durante el desarrollo del semestre. También, uno de los cambios que hay que considerar, es que ahora lo anterior se debe desarrollar en una aplicación web, ya que hay tener en cuenta nuevas solicitudes del cliente como el facilitar el acceso a más usuarios, evitando aplicaciones de escritorio.
