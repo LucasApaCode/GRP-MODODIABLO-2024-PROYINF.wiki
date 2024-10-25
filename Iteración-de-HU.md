@@ -14,7 +14,7 @@ Como se mencionó, se intentarán los siguientes cambios:
 Estos dos cambios son necesarios para asegurar que las historias de usuario ya implementadas estén en el estado más estable posible antes de poner en marcha nuevas HU o funcionalidades que se podrían ver afectadas en sus comportamientos esperados. Con ello, podremos mitigar lo más posible la propagación de errores en las funcionalidades futuras. 
 
 El segundo cambio no es de código, sino más bien de organización de este, por lo cual no se verá reflejado en el repositorio más allá de este documento.
-![image](https://github.com/user-attachments/assets/050056ec-b120-4c0e-938a-594e05f51958)
+![image](https://github.com/user-attachments/assets/27daf7d5-4ce0-455a-9612-18ae0c810a9f)
 
 Si el cambio realizado de formato de codificación de texto no funciona, consideraremos en primer lugar que el error es de las unittest y no del programa e intentaremos hacer las pruebas nuevamente con un código distinto.
 
