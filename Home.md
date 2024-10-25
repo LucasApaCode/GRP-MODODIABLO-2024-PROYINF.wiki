@@ -27,4 +27,4 @@ Los elementos trabajados son los siguientes:
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 * [Casos de Prueba](Casos-de-Prueba)
 * [Evaluación de Arquitectura](Evaluación-de-Arquitectura)
-* [Iteración de HU](Iteracion)
+* [Iteración de HU](Iteración-de-HU)
