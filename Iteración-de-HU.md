@@ -20,3 +20,8 @@ Si el cambio realizado de formato de codificación de texto no funciona, conside
 
 Si esto no funciona, se deberá seguir analizando el código con los mismos fines comentados.
 Por otra parte, se tendrá en consideración el cambio de codificación en una carpeta segregada para poder controlar el comportamiento de la app sin generar nuevos errores (es decir, se mantiene un back-up del código original para detectar posibles errores nuevos creados por la modificación)
+
+***
+
+> La nueva versión fue incorporada en la carpeta "[fixes](https://github.com/LucasApaCode/GRP-MODODIABLO-2024-PROYINF/tree/main/fixes)".
+> No se asocia a un HU pues es un cambio general de código.
